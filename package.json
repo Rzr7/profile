@@ -1,0 +1,19 @@
+{
+  "name": "npopov-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/preview.mjs",
+    "revisions": "node tools/revisions.mjs",
+    "materials": "node tools/materials.mjs",
+    "art": "node tools/posters.mjs && node tools/stills.mjs && node tools/horizons.mjs",
+    "vendor": "node tools/vendor.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter-tight": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@napi-rs/canvas": "0.1.80",
+    "three": "0.180.0"
+  }
+}

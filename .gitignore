@@ -1,2 +1,11 @@
 .DS_Store
 .idea
+node_modules/
+
+# Local game asset exporters
+/tools/deck.mjs
+/tools/meadow.ps1
+/tools/meadow.py
+/tools/meadow.motif
+/tools/props.py
+/tools/turf.mjs

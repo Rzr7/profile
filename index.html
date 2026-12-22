@@ -1,221 +1,242 @@
 <!doctype html>
-<html>
-    <head>
-        <title>Nikita Popov - Personal website</title>
-        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name=”robots” content="index, follow">
-        <meta charset="UTF-8">
-        <meta name="title" content="Nikita Popov - Personal website">
-        <meta name="description" content="Hi, My name is Nikita Popov. I have been in web development for more than 3 years. I always take responsibility for my work and try to take everything on time. You will find more information about my abilities on this website.">
-        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-        <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-        <link rel="stylesheet" href="assets/css/styles.css">
-    </head>
-    <body>
-        <nav class="navbar" role="navigation">
-            <div class="container">
-                <div class="logo">
-                    <img src="assets/img/logo.png" alt="logo">
-                </div>
-                <div class="nav-btns">
-                    <a href="#contact" class="button is-purple">Say Hello</a>
-                </div>
-            </div>
-        </nav>
-        <section class="center-text margin-bottom">
-            <div class="container">
-                <div class="title big">Software Engineer</div>
-                <div class="description">Give me some coffee and I will show you the magic</div>
-                <div class="avatar"><img src="assets/img/avatar_purple.png" alt="avatar"></div>
-            </div>
-        </section>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e2dfd5">
+  <title>Nikita Popov — AI Native Software Engineer</title>
+  <meta name="description" content="Nikita Popov, an AI Native Software Engineer at work on mobile platforms and indie games. From React Native at Bolt to Duel Legends and Billion Nails at Red Cake.">
+  <link rel="canonical" href="https://npopov.dev/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nikita Popov — Behind the Visible">
+  <meta property="og:description" content="I build tools for the people who make apps. Then I go home and build entire worlds.">
+  <meta property="og:url" content="https://npopov.dev/">
+  <meta property="og:image" content="https://npopov.dev/assets/art/share.jpg">
+  <meta property="og:image:alt" content="A traveller approaching a floating doorway above the sea at sunset">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/vendor/inter-tight/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=e3ad3b088a13">
+  <script type="module" src="assets/js/main.js?v=53fc070474ca"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mark" viewBox="0 0 76 36" fill="currentColor">
+      <path d="M0 35 12 1h8L8 35zm14 0L26 1h8L22 35zM38 35V1h8l21 22V1h8v34h-8L46 13v22z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M4 13l8 8 8-8" fill="none" stroke="currentColor" stroke-width="1.65"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm0 4 10 5 10-5M2 16l10 5 10-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="star" viewBox="0 0 40 40"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" fill="none" stroke="currentColor" stroke-width="6.4"/></symbol>
+  </svg>
+  <a class="skip" href="#work">Skip to work</a>
+  <header id="site-header">
+    <a class="logo" href="#home" aria-label="Nikita Popov, home"><svg aria-hidden="true"><use href="#mark"/></svg></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#ai">AI Native</a>
+      <div class="nav-group">
+        <a href="#games">Games</a>
+        <div class="subnav">
+          <a href="#games">Duel Legends</a>
+          <a href="#nails">Billion Nails</a>
+        </div>
+      </div>
+      <a href="#archive">Archive</a>
+      <div class="nav-group">
+        <a href="#contact">Contact</a>
+        <div class="subnav">
+          <a href="https://www.linkedin.com/in/nikita-popov-link/" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="https://github.com/Rzr7" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </nav>
+    <button class="menu js" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </header>
+  <main>
+    <section id="home" aria-label="Introduction">
+      <div class="opening">
+        <div class="arrival" aria-hidden="true"></div>
+        <div class="wire-sky" aria-hidden="true"></div>
+        <div id="portal" class="viewport" aria-hidden="true"></div>
+      </div>
+      <div class="titles">
+        <div class="hero-copy">
+          <h1>Nikita<br>Popov</h1>
+          <p>
+            <svg aria-hidden="true"><use href="#star"/></svg>
+            AI Native Software Engineer
+            <span class="location">Tallinn, Estonia</span>
+          </p>
+        </div>
+        <div class="hero-floor">
+          <a class="explore" href="#work"><span><svg aria-hidden="true"><use href="#down"/></svg></span>Scroll to begin</a>
+          <button type="button" id="structure" class="glass js" aria-pressed="false">
+            <svg aria-hidden="true"><use href="#layers"/></svg><span>Reveal structure</span>
+          </button>
+        </div>
+      </div>
+      <p class="invitation">
+        <strong>Welcome<span>.</span></strong>
+        Before I ask you to hammer a billion nails, <em>let me tell you a story.</em>
+      </p>
+    </section>
 
-        <section class="is-purple big-space">
-            <div class="container">
-                <div class="title center-text">Hi, I'm Nikita. Nice to meet you.</div>
-                <div class="description justify-text big-space">I have been working in software engineering since 2017.
-                    During this time, I have gained experience freelancing, collaborating with web agencies, and contributing to a local unicorn startup.
-                    I take pride in being responsible for my work and consistently strive to meet deadlines.
-                    More details about my skills and expertise can be found below.</div>
+    <section id="work" class="section work" tabindex="-1">
+      <div class="spread">
+        <div class="copy">
+          <p class="label">Bolt &nbsp; / &nbsp; React Native Platform</p>
+          <h2>Behind<br>every release<span>.</span></h2>
+          <p class="lead">I build tools for the people who build mobile apps. You might never see my work, but you feel it every time you open one of Bolt Food’s mobile apps.</p>
+          <p>Say you change one line of code. You could spend an hour waiting for the app to build. I got that down to about the time it takes to make coffee.</p>
+          <p>As a Senior Software Engineer at Bolt, I write code for our React Native apps, work on migrations and build the infrastructure behind our releases. My team focused on making the apps faster and strengthening React Native culture across Bolt.</p>
+        </div>
+        <figure class="orb scene">
+          <div class="orb-still" aria-hidden="true"></div>
+          <div class="viewport" id="network" aria-hidden="true"></div>
+          <figcaption><strong>10M+</strong>OTA patches in one month</figcaption>
+          <button class="glass js" id="trace" aria-pressed="false"><span class="point"></span><span>Trace a patch</span></button>
+        </figure>
+      </div>
+      <div class="results">
+        <div><h3><span>40–60</span> <svg aria-hidden="true"><use href="#arrow"/></svg> 5–7 min</h3><p>I cut CI build times from 40–60 minutes to 5–7 minutes.</p>
+          <div class="build-times" aria-hidden="true"><i></i><i></i></div>
+        </div>
+        <div><h3>30 min</h3><p>I built an in-house over-the-air update server. It delivered over 10 million patches in a month and let us ship fixes to users within 30 minutes.</p></div>
+        <div><h3>2 weeks</h3><p>I adapted our apps for iPhone Duo in two weeks.</p></div>
+        <div><h3>New Architecture</h3><p>My team and I migrated our apps to React Native’s New Architecture. That was a hell of a ride. Glad it’s behind us.</p></div>
+      </div>
+      <details class="history">
+        <summary>Earlier engineering work<span class="plus"></span></summary>
+        <div>
+          <p><b>Testing infrastructure at Bolt</b>As a Senior Software Engineer in Test, I built tools with Detox and Playwright that saved QA over eight hours per regression cycle.</p>
+          <p><b>Full-stack development since 2017</b>I started with e-commerce, internal tools and web apps. My toolkit has included TypeScript, React, Node.js, Go, PHP and SQL.</p>
+        </div>
+      </details>
+    </section>
+
+    <div class="passage dawn">
+      <p class="narration"><span>Apparently, writing code all day <em>isn’t enough.</em></span></p>
+    </div>
+    <section id="ai" class="section babel">
+      <div class="spread reverse">
+        <div class="copy">
+          <p class="label">AI Native &nbsp; / &nbsp; My process</p>
+          <h2>Beyond<br>Babel<span>.</span></h2>
+          <p class="lead">Could the builders of Babel have finished the tower if they’d had AI?</p>
+          <p>Maybe. I bet they’d still be arguing about the architecture, though.</p>
+          <p>I’ve always picked up new programming languages as I needed them. AI speeds that up.</p>
+          <p>I use AI to think through a design, write code, test it and review the result. These days, I spend the time I get back making games.</p>
+        </div>
+        <figure class="tower scene">
+          <div class="tower-disc"></div>
+          <div class="viewport" id="languages" aria-hidden="true"></div>
+          <figcaption class="sr">TypeScript, Swift, Kotlin, Python, Java, PHP, SQL and Go line up on the tiers of Babel. As you scroll past, the tower spins apart around a single passage.</figcaption>
+          <button class="outline js" id="align" aria-pressed="false"><svg aria-hidden="true"><use href="#layers"/></svg><span>Align the tower</span></button>
+        </figure>
+      </div>
+    </section>
+
+    <div class="passage eclipse">
+      <p class="narration"><span>Some days, my first game was just a very fancy <em>waiting room.</em></span></p>
+    </div>
+    <section id="games" class="section duel">
+      <div class="spread">
+        <div class="copy">
+          <p class="label">Red Cake &nbsp; / &nbsp; First game</p>
+          <h2>Duel<br>Legends<span>.</span></h2>
+          <p class="lead">I named my studio Red Cake. The entire development team was me.</p>
+          <p>In September 2025 I shipped my first game on Steam, a competitive multiplayer card battler. It flopped. Imagine sitting down for a quick duel and waiting for an opponent who never shows up.</p>
+          <a class="external" href="https://store.steampowered.com/app/3059670/Duel_Legends/" target="_blank" rel="noopener">View on Steam <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="cards scene">
+          <div class="deck-stage">
+            <div class="hand">
+              <div class="missing" aria-hidden="true"><i></i><span>Searching for<br>opponents…</span></div>
+              <button class="card" id="flip" type="button" aria-label="Flip the Duel Legends card" aria-describedby="card-status" aria-pressed="false" disabled>
+                <span class="card-turn">
+                  <span class="side face"></span>
+                  <span class="side back"><strong>Defeat</strong><small>Tutorial complete</small></span>
+                </span>
+              </button>
             </div>
-        </section>
-        <section class="slide-up-section">
-            <div class="list-column">
-                <div class="icon"><i class="fa fa-code"></i></div>
-                <div class="title">Full-Stack Developer</div>
-                <div class="description">I like to code things from scratch, and enjoy bringing ideas to life in the browser.</div>
-
-                <div class="block">
-                    <div class="title is-purple">Languages I speak:</div>
-                    <div class="description">
-                        HTML, CSS, Sass, Less</br>
-                        JavaScript, TypeScript</br>
-                        PHP, SQL, Java, Python, Go
-                    </div>
-                </div>
-                <div class="block">
-                    <div class="title is-purple">Technologies I'm familiar with:</div>
-                    <div class="description">
-                        NodeJS, Laravel</br>
-                        WordPress, October CMS</br>
-                        React, Angular, Webpack</br>
-                        Spring
-                    </div>
-                </div>
-                <div class="block">
-                    <div class="title is-purple">Development tools:</div>
-                    <div class="description">
-                        PhpStorm, IntelliJ IDEA, PyCharm, WebStorm</br>
-                        GoLand, GitHub, Gitlab, Bitbucket</br>
-                        Codepen, Bootstrap</br>
-                        Terminal
-                    </div>
-                </div>
+            <div class="deck-nav js" role="group" aria-label="Duel Legends cards">
+              <button type="button" id="prev-card" aria-label="Previous card"><svg aria-hidden="true"><use href="#down"/></svg></button>
+              <button type="button" id="flip-action">Flip card</button>
+              <button type="button" id="next-card" aria-label="Next card"><svg aria-hidden="true"><use href="#down"/></svg></button>
             </div>
-        </section>
+          </div>
+          <span class="sr" id="card-status" aria-live="polite" aria-atomic="true">Elusive Shield. Every Evasion has a 10% chance to gain 20 stacks of Shields.</span>
+        </div>
+      </div>
+      <div class="lessons">
+        <h3>What I’d do differently</h3>
+        <p><b>Start smaller.</b>Pick a scope I can sustain on my own. A game that needs a constant stream of new content can eat every free hour.</p>
+        <p><b>Find the audience early.</b>Multiplayer needs a compelling idea, real marketing and enough people online at the same time to make a match.</p>
+        <p><b>Make time to listen.</b>I underestimated how much time it takes to talk to players and act on their feedback.</p>
+      </div>
+    </section>
 
-
-        <section class="center-text margin-top">
-            <div class="container">
-                <div class="title">My Recent Work</div>
-                <div class="description big-space">Here are a few projects I've worked on recently. Want to see more? <a class="is-purple font-regular" href="mailto:nikita3322@gmail.com">Email me.</a></div>
-            </div>
-            <div class="container portfolio-blocks">
-                <div class="block">
-                    <div class="bg-image cover-image"><img src="assets/img/portfolio/DuelLegends.webp"></div>
-                    <div class="hover-block">
-                        <div class="description">
-                            Duel Legends:<br>
-                            Multiplayer card-based auto-battler game (Coming soon)
-                        </div>
-                        <a class="button is-purple" target="_blank" href="https://redcake.eu/">Visit website ></a>
-                    </div>
-                </div>
-                <div class="block">
-                    <div class="bg-image"><img src="assets/img/portfolio/technocircle_logo.svg"></div>
-                    <div class="hover-block">
-                        <div class="description">
-                            Refurbished electronics e-shop
-                        </div>
-                        <a class="button is-purple" target="_blank" href="https://technocircle.ee/">Visit website ></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <section class="is-purple center-text big-space">
-            <div class="container">
-                <div class="title">My Startup Projects</div>
-                <div class="description big-space">
-                    Each developer has his own idea for a startup, and I am no exception.
-                    Over the past few years, I tried to launch several startups,
-                    it was a good experience for me, despite the fact that so far all of them have failed,
-                    I'm not going to stop there.</div>
-            </div>
-        </section>
-        <section class="slide-up-section startup-blocks container">
-            <div class="startup-block">
-                <div class="logo"><img style="height: auto;max-width: 100px;" src="assets/img/startup/redcake/logo.png"></div>
-                <div class="description">Small indie game studio, we make games!</div>
-                <div class="status">
-                    <div class="link"><a target="_blank" style="opacity: 1;" href="https://redcake.eu">https://redcake.eu</a></div>
-                </div>
-            </div>
-            <div class="startup-block">
-                <div class="logo"><img src="assets/img/startup/snakk/logo.svg"></div>
-                <div class="description">The platform where you need to do a minimum of steps to place an order.</div>
-                <div class="status">
-                    <i class="fa fa-power-off"></i> Shutdown in 2022
-                    <div class="link"><a target="_blank" style="opacity: 1;" href="https://snakk.ee">https://snakk.ee</a></div>
-                </div>
-            </div>
-
-            <div class="startup-block">
-                <div class="logo"><img src="assets/img/startup/skymap/logo.png"></div>
-                <div class="description">Designed star maps with a unique arrangement of stars in your chosen place and time.</div>
-                <div class="status"><i class="fa fa-power-off"></i> Shutdown in 2020</div>
-            </div>
-
-            <div class="startup-block">
-                <div class="logo"><img src="assets/img/startup/nextone/logo.png"></div>
-                <div class="description">Freelance exchange web-site working on Estonian market. </div>
-                <div class="status"><i class="fa fa-power-off"></i> Shutdown in 2019</div>
-            </div>
-
-            <div class="startup-block">
-                <div class="title">WebDibz</div>
-                <div class="description">
-                    Open-Source project.<br>
-                    Block-based page constructor.<br>
-                    A library that could be added to your projects absolutely free of charge.
-                </div>
-                <div class="status">
-                    <i class="fa fa-power-off"></i> Shutdown in 2020
-                    <div class="link"><a style="opacity: 1;" target="_blank" href="https://github.com/Rzr7/webdibz">https://github.com/Rzr7/webdibz</a></div>
-                </div>
-            </div>
-        </section>
-
-
-        <section class="center-text margin-top" id="contact">
-            <div class="container">
-                <div class="title">Interested in collaborating with me?</div>
-                <div class="description">I'm always open to discussing product developing work or partnership opportunities.</div>
-
-                <div class="form">
-                    <form action="mailto:nikita3322@gmail.com" method="get" enctype="text/plain">
-                        <input type="hidden" id="subject" name="subject" value="Collaboration&nbsp;request">
-                        <div class="form-row">
-                            <div class="form-input">
-                                <label for="name">Name</label>
-                                <input type="text" id="name" name="name" required>
-                            </div>
-                            <div class="form-input">
-                                <label for="email">Email</label>
-                                <input type="email" id="email" name="email" required>
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-input textarea">
-                                <label for="body">Message</label>
-                                <textarea id="body" rows="5" name="body" required></textarea>
-                            </div>
-                        </div>
-                        <div class="form-submit">
-                            <button type="submit" class="button is-purple">Submit</button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </section>
-
-        <footer class="is-purple center-text">
-            <div class="social">
-                <a target="_blank" href="https://github.com/Rzr7" class="social-button">
-                   <i class="fa fa-github"></i>
-                </a>
-                <a target="_blank" href="https://www.linkedin.com/in/nikita-popov-link/" class="social-button">
-                    <i class="fa fa-linkedin"></i>
-                </a>
-                <a target="_blank" href="mailto:nikita3322@gmail.com" class="social-button">
-                    <i class="fa fa-envelope"></i>
-                </a>
-            </div>
-            <div class="copy">Done by me &copy; Nikita Popov</div>
-        </footer>
-    </body>
-    <script>
-      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-          e.preventDefault();
-
-          document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-          });
-        });
-      });
-    </script>
+    <div class="passage meadow">
+      <p class="narration"><span>So I gave the next player <em>a hammer.</em></span></p>
+    </div>
+    <section id="nails" class="section nails">
+      <div class="spread reverse">
+        <div class="copy">
+          <p class="label">Red Cake &nbsp; / &nbsp; In development</p>
+          <h2>Billion<br>Nails<span>.</span></h2>
+          <p class="lead">This time, one player is enough to get started.</p>
+          <p>A cottage, a hammer and a field of bent nails. Drive them in one by one, upgrade your tools, then put machines to work. Play solo or invite a friend to join you in online co-op.</p>
+          <p>I’m using AI to generate some of the 3D models and help localize the game.</p>
+          <a class="external" href="https://store.steampowered.com/app/5570330/Billion_Nails/" target="_blank" rel="noopener">Wishlist on Steam <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <figure class="hammer scene">
+          <div class="viewport" id="field" aria-hidden="true"></div>
+          <span id="remaining" role="status"></span>
+          <button class="outline js" id="hit" type="button"><span>Hammer a nail</span> <span class="count" aria-live="polite">0 / 9</span></button>
+          <figcaption class="sr">A small interactive patch of the field with nine nails and a hammer.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="passage paper">
+      <p class="narration"><span>I’m still working on that billion. Want to see <em>what came before?</em></span></p>
+    </div>
+    <section id="archive" class="section archive">
+      <p class="label">Selected experiments</p>
+      <h2>Archive<span>.</span></h2>
+      <p class="archive-note">I love starting from scratch. Before I got hooked on making games, I built websites, mobile apps and startups.</p>
+      <div class="catalog">
+        <details>
+          <summary><b>Technocircle</b><span>E-commerce</span><i class="plus"></i></summary>
+          <div><p>An online store that gives refurbished electronics a second life.</p><a class="external" href="https://technocircle.ee/" target="_blank" rel="noopener">View project <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </details>
+        <details>
+          <summary><b>Snakk</b><span>Food ordering</span><i class="plus"></i></summary>
+          <div><p>A QR ordering platform for restaurants. Scan the code at your table, choose a dish and order. Closed in 2022.</p><a class="external" href="https://snakk.ee/" target="_blank" rel="noopener">Project page <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </details>
+        <details>
+          <summary><b>Skymap</b><span>Personalized prints</span><i class="plus"></i></summary>
+          <div><p>A custom star map showing the sky over a particular place at a particular moment. Closed in 2020.</p><img src="assets/img/startup/skymap/preview%20skymap.jpg" alt="Skymap project preview" loading="lazy"></div>
+        </details>
+        <details>
+          <summary><b>Nextone</b><span>Marketplace</span><i class="plus"></i></summary>
+          <div><p>A freelance marketplace for Estonia. Closed in 2019.</p><img src="assets/img/startup/nextone/preview.jpg" alt="Nextone project preview" loading="lazy"></div>
+        </details>
+      </div>
+    </section>
+    <footer id="contact" class="section contact">
+      <p class="label">Contact</p>
+      <h2>Let’s connect<span>.</span></h2>
+      <div class="socials">
+        <a class="external" href="https://www.linkedin.com/in/nikita-popov-link/" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="external" href="https://github.com/Rzr7" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="signoff">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <span>© Nikita Popov</span>
+        <a href="#home">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </footer>
+  </main>
+</body>
 </html>
